@@ -7,4 +7,8 @@ window.SONGS = [
   { title: "Last Xmas Reimagined", artist: "Jakaiyah B", file: "audio/jakaiyah-b-last-xmas.mp3" },
   { title: "SantaSRT We Bang", artist: "Keshaun S", file: "audio/keshaun-s-santasrt-we-bang.mp3" },
   { title: "Up to 11", artist: "A.C.", file: "audio/ac-up-to-11.mp3" },
+  { title: "F3LiZ NaVidad", artist: "Nicoya & souljuhsaint", file: "audio/nicoya-souljuhsaint-f3liz-navidad.mp3" },
+  { title: "God Holiday", artist: "Nemo ft. Kingston", file: "audio/nemo-kingston-god-holiday.mp3" },
+  { title: "SugarPLUMM (Instrumental)", artist: "J.MO", file: "audio/jmo-sugarplumm.mp3" },
+  { title: "Harold and His Angels (Instrumental)", artist: "Desmond + J.J.", file: "audio/desmond-jj-harold-and-his-angels.mp3" },
 ];

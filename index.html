@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>HSRA Christmas Album</title>
+<title>HSRA Christmas Album 2026</title>
 <style>
   :root { --text:#f3f8ff; --mute:#a9bfe0; --ice:#8fdcff; --red:#e8455a; --gold:#ffc01e; --glass:rgba(20,42,78,.62); --line:rgba(190,225,255,.22); }
   * { box-sizing:border-box; -webkit-tap-highlight-color:transparent; }
@@ -88,7 +88,7 @@
 <main>
   <header>
     <img src="art/hsrabanner.png" alt="HSRA — High School for Recording Arts">
-    <h1>Christmas Album</h1>
+    <h1>Christmas Album 2026</h1>
     <div class="sub">Recorded at HSRA</div>
   </header>
 
@@ -116,7 +116,7 @@
       <ol class="list" id="list"></ol>
     </section>
   </div>
-  <footer>❄ Happy Holidays from High School for Recording Arts ❄</footer>
+  <footer>❄ Happy Holidays 2026 from High School for Recording Arts ❄</footer>
 </main>
 
 <audio id="au" preload="metadata"></audio>
@@ -144,7 +144,7 @@ function load(i, play) {
   $('art').innerHTML = s.art ? `<img src="${esc(s.art)}" alt="">` : FLAKE;
   $('seek').value = 0; $('cur').textContent = '0:00'; $('tot').textContent = '0:00';
   document.querySelectorAll('.song').forEach((b,n) => b.classList.toggle('on', n === idx));
-  if ('mediaSession' in navigator && window.MediaMetadata) navigator.mediaSession.metadata = new MediaMetadata({ title:s.title, artist:s.artist || '', album:'HSRA Christmas Album' });
+  if ('mediaSession' in navigator && window.MediaMetadata) navigator.mediaSession.metadata = new MediaMetadata({ title:s.title, artist:s.artist || '', album:'HSRA Christmas Album 2026' });
   if (play) start();
 }
 function start() { setupAudio(); au.play().catch(() => {}); }
